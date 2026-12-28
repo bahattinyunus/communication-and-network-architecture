@@ -4,6 +4,9 @@
 
 # İletişim ve Ağ Mimarisi (`iletisim-ve-ag-mimarisi`)
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 **İnsan ilişkilerini kartvizit biriktirme refleksinden çıkarıp; güvene dayalı, karşılıklı değer üreten ve zamanla bileşik getiri sağlayan stratejik bir ağ topolojisine dönüştüren açık kaynaklı bilgi, protokol ve Kişisel CRM sistemi.**
 
 [![Canlı Eğitim Sitesi](https://img.shields.io/badge/Canlı%20Akademi-Netlify%20Üzerinde%20Açık-00c7b7?style=for-the-badge&logo=netlify)](https://iletisim-ve-ag-mimarisi.netlify.app)
